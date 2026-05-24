@@ -1,0 +1,22 @@
+# Environment secrets — never commit
+.env
+.env.local
+bot/.env
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Playwright browser sessions (contains login cookies, owned by root)
+bot/browser-data/
+
+# Logs
+*.log
+/tmp/
+
+# OS
+.DS_Store
