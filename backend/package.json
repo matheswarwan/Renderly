@@ -20,7 +20,7 @@
     "ioredis": "^5.3.2",
     "jsdom": "^24.0.0",
     "jsonwebtoken": "^9.0.2",
-    "mailparser": "^3.6.9",
+    "mailparser": "^3.9.14",
     "node-fetch": "^2.7.0",
     "node-html-parser": "^6.1.13",
     "nodemailer": "^6.9.9",
